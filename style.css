@@ -1,0 +1,82 @@
+p{
+    color:blueviolet;
+    font-family: Arial;
+}
+
+body{
+    background-color:white
+}
+
+h2{
+    color:#ff0000;
+}
+
+
+*{
+    /* universal selector  will apply to all the document */
+    color:burlywood;
+}
+
+#h3first{
+    color:aquamarine
+}
+#h3second{
+    color:chocolate
+}
+
+
+.myClass{
+    /* if wanna make multiple elements to same id and same attributes then we use class selector */
+    color:magenta
+}
+
+
+#box{
+    background-color: blue;
+}
+
+#allign{
+    text-align: center;
+    /* text-align: left;
+    text-align: right; */ 
+
+    text-decoration: line-through;
+    /* text-decoration: underline;
+    text-decoration: overline; */
+}
+
+a{
+    color:blue;
+    text-decoration: none;
+}
+
+h1{
+    text-decoration: blue wavy underline;
+    font-weight: 100;
+    font-style: italic;
+}
+
+
+#fs{
+    font-size: 20px;
+}
+#lineheight{
+    line-height: 50px;
+}
+
+#fontWeight{
+    font-weight: 900;
+    color:red
+
+}
+
+#fFamily{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#fSize{
+    font-size: 20px;
+}
+#lineHeight{
+    line-height: 50px;
+    text-transform: capitalize;
+}
