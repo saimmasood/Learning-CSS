@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #inlineDiv{
+            display: inline-block;
+            background-color: pink;
+            border: 2px solid black;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+        #blockSpan{
+            display: block;
+            background-color: pink;
+            border: 2px solid black;
+        }
+
+        #inline_Block_Div{
+            background-color: pink;
+            margin: 50px;
+            padding:15px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="inlineDiv">this is a div given a display inline but then margin top and bottom and all the properties like height width etc doesnt work so we use inline-block </div>
+    <span id="blockSpan">this is a span given display block and diplay none will delete the elment from html frame and also the space allocated on screen , but if we use visibility :hidden then the space allocated will remain in html frame</span>
+
+    <div id="inline_Block_Div">this div is inline block</div>
+
+</body>
+</html>
