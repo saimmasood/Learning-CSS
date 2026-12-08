@@ -42,6 +42,41 @@
              padding:70px;  
             
         }
+
+        .trafficLight{
+            border:3px solid black;
+            background-color: rgba(11, 7, 7, 0.133);
+            height:250px;   
+            width: 100px;;
+        }
+        .trafficLight >div{
+            border-radius: 50%;
+            margin: 25px;
+
+        }   
+        #red{
+            background-color: red;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            border: 2px solid black;
+        }  
+        #yellow{
+            background-color: yellow;
+            height: 50px;
+            width: 50px;
+                border: 2px solid black;
+            border-radius: 50%;
+        }   
+        #green{
+            background-color: green;
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            border: 2px solid black;
+        }         
+
+
     </style>
 
 </head>
@@ -60,5 +95,15 @@
    <div id="borderRadius"> this element has border radius 30px</div>
 
    <div id="circle"> to create a circle we create a square box, height=width = equal, and border-radius=50%    ,,,,padding can be used as  top , right , bottom, left 1px 1px 1px 1px  ......and margin is same as padding but its the gap between the containers</div>
+
+
+
+   <div class="trafficLight">
+    <div id="red"></div>
+    <div id="yellow"></div>
+    <div id="green"></div>
+   </div>
+
 </body>
+
 </html>
