@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    #parent{
+        width:250px;
+        height: 250px;
+        background-color: green;
+        border: 2px solid black;
+    }
+    #child{
+        height: 100%;
+        padding: 10%;
+        background-color: pink;
+        border:2px solid black;
+        box-sizing: border-box;
+    }
+    #emParent{
+        background-color: green;
+        font-size: 15px;
+        margin: 15px;
+        border: 2px solid black;
+        width:600px;
+    }
+    #emChild{
+        background-color: pink;
+        font-size: 2em;
+    }
+</style>
+<body>
+    
+<div id="parent">
+    <div id="child">making the width or any measurement to like 50% will make it relative to !width of its parent,margin,padding everything relative to the parent, height 50% will make hieght relative to parents height but everything else relative to parents width </div>
+</div>
+
+<div id="emParent">
+    parent
+    <div id="emChild">
+        child has font size 2em = double the parent's.............    
+        and if we set width:5em then the width will be the 5 times of the its own font size
+        ............and width:5rem will make it 5 times to the main html body's font size i.e default one 16px or we can also change that
+    </div>
+
+    <div>
+        vh to set any element relative to height of borwser screen 
+        and vw vise versa to width
+    </div>
+</div>
+
+</body>
+</html>
