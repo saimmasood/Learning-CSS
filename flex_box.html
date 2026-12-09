@@ -15,11 +15,13 @@
             width:100px;
             display:inline-block;
             border:2px solid black;
-            margin-top: 5px;;
+            margin-top: 5px;
         }
         #container{
             height: 200px;
             width:800px;
+            display: flex;
+            flex-direction: column;
         }
         #box1{
             background-color: red;
@@ -51,6 +53,9 @@
     <div id="box4">box4</div>
     <div id="box5">box5</div>
 
+    default would be row ,but we can set column ,row reverse and colum reverse respectively
+    <br>
+    all flex items would alway fit in the flex container irrespective of the their given height or widths as long as their content allow i.e fits in that space
 </div>
     
 </body>
