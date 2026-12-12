@@ -22,6 +22,7 @@
             width:800px;
             display: flex;
             flex-direction: column;
+
         }
         #box1{
             background-color: red;
@@ -37,6 +38,17 @@
         }
         #box5{
             background-color: pink;
+        }
+
+
+
+             #container2{
+            height: 200px;
+            width:800px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+
         }
     </style>
 
@@ -57,6 +69,29 @@
     <br>
     all flex items would alway fit in the flex container irrespective of the their given height or widths as long as their content allow i.e fits in that space
 </div>
-    
+
+
+<br><br>
+<div id="container2">
+
+    <div id="box1">box1</div>
+    <div id="box2">box2</div>
+    <div id="box3">box3</div>
+    <div id="box4">box4</div>
+    <div id="box5">box5</div>
+
+</div>
+
+
+    justify content can the alignment of the flext elements along the main axis row/column etc 
+    <br>
+    .............,center,fext-start , flex-end will align at start and end respectively, space around will make the <b>space around </b> and <b>space inbetween</b> will make space in between with no space between border with the first and last element, and space evenly will do evenly
+
+    ..............................
+    flex wrap
+    align-self etc
+    ................
+
+    if the main container has lass space than all the flext items, than the item will shrink equally but flext-shrink 2 will make that one specifix item which has it shrink double, or we can also set other values etc 0.5,0 4,etc, and flex-grow will makethem grow more that their own dimensions etc
 </body>
 </html>
