@@ -50,6 +50,24 @@
             justify-content: space-around;
 
         }
+
+
+                #inner{
+            height: 100px;
+            width: 100px;
+            background-color: bisque;
+            border:2px solid black;
+        }
+        #outer{
+            height: 400px;
+            width: 400px;
+            background-color: aqua;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid black;
+        }
+
     </style>
 
 </head>
@@ -93,5 +111,12 @@
     ................
 
     if the main container has lass space than all the flext items, than the item will shrink equally but flext-shrink 2 will make that one specifix item which has it shrink double, or we can also set other values etc 0.5,0 4,etc, and flex-grow will makethem grow more that their own dimensions etc
+
+    <br><br><br><br>
+    <div id="outer">
+        <div id="inner"></div>
+    </div>
+    <b>
+        align items is used to align flex item accross the cross axis(not main) like i did here, it is used in the outer container , not in the items css................and align self is used to align the item itself in the item css and self has higher priority</b>
 </body>
 </html>
