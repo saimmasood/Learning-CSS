@@ -15,17 +15,31 @@
             background-color: red;
             font-size: 30px;
             font-weight: 500px;
+            transition-duration: 1s;
+            border: 2px solid black;
+            border-radius: 50%;
+            transition-timing-function: ease-in;
+            transition-delay: 1s;
+        /*  transition: all 1s ease-in 1s;*/
         }
         div:active{
             background-color: green;
             font-size: 30px;
             font-weight: 500px;
+            transition-duration: 3s;
+            transition-timing-function: steps(5);
         }
     </style>
 </head>
 <body>
     
     <div>hover to red,click and hold to green</div>
+    <h4>transition will manage or help the state changing of an element, like hover,active etc transitions from one to another</h4>
+    <h4>transition timing functions are ease-in ,out , cubic , steps as observed by clicking the hovered sphere etc</h4>
+    <h4>can also set transition delay , like after how much time the transition should start to happen</h4>
+
+    <h2 style="font-size: 30px;">transition short way/hand -> transition: all duration timing-function delay;
+        </h2>
 
 </body>
 </html>
