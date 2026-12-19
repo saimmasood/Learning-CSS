@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        
+        @keyframes first_animation {
+            from{background-color: green;}
+            to{background-color: blue;}
+        }
+        #kframe{
+            height: 100px;
+            width: 100px;
+            background-color: green;
+            border: 2px solid black;
+            border-radius: 50%;
+            margin-top: 40px;
+            padding:5px;
+            
+            animation-name: first_animation;
+            animation-duration: 0.25s;
+            /* animation-timing-function: cubic-bezier(); */
+            animation-delay: 0.5;
+            animation-iteration-count: infinite;
+            animation-direction: reverse;
+        }
+
+
+        .sun{
+            height: 100px;
+            width: 100px;
+            background-color: #F28C38;
+            border: 2px solid #F28C38;
+            border-radius: 50%;
+            margin-top: 100px;
+            padding:5px;
+            position: absolute;
+            
+        }
+        @keyframes moving_sun {
+            from{left:100px;}
+            to{ left:500px; }
+            
+        }
+        #sun1{
+            animation-name: moving_sun;
+            animation-duration: 2.5s;
+            /* animation-timing-function: cubic-bezier(); */
+            animation-delay: 0.2s;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+        }
+                #sun2{
+            animation-name: moving_sun;
+            animation-duration: 2.5s;
+            /* animation-timing-function: cubic-bezier(); */
+            animation-delay: 0.2s;
+            animation-iteration-count: infinite;
+            animation-direction: reverse;
+        }
+                #sun3{
+            animation-name: moving_sun;
+            animation-duration: 2.5s;
+            /* animation-timing-function: cubic-bezier(); */
+            animation-delay: 0.2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+                #sun4{
+            animation-name: moving_sun;
+            animation-duration: 2.5s;
+            /* animation-timing-function: cubic-bezier(); */
+            animation-delay: 0.2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+             }
+    </style>
+</head>
+<body>
+    
+    animations are basically a better way just to do the transformations with transitions
+    
+    <div id="kframe">key frames </div>
+
+    <!-- animation-name
+                    duration
+                    timing-function
+                    delay
+                    iteration-count
+                    direction 
+                    
+                    first four were also used in transition etc-->
+
+    <div class="sun" id="sun1">normal</div>
+    <br><br><br><br><br><br><br>
+    <div class="sun" id="sun2">reverse</div>
+    <br><br><br><br><br><br><br>
+    <div class="sun" id="sun3">alternate</div>
+    <br><br><br><br><br><br><br>
+    <div class="sun" id="sun4">alternate-reverse</div>
+
+    <br><br><br>
+    shorthand
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+       
+
+    
+</body>
+</html>
